@@ -1,6 +1,7 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import Header from './components/Header'
 import Home from './pages/Home'
+import CountryPage from './pages/CountryPage'
 import NotFound from './pages/NotFound'
 import './styles/App.css'
 
@@ -11,10 +12,7 @@ function App() {
       <main className="app">
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route
-            path="/country/:name"
-            element={<div className="placeholder-page">Country details coming soon.</div>}
-          />
+          <Route path="/country/:code" element={<CountryPage />} />
           <Route
             path="/favourites"
             element={<div className="placeholder-page">Favourites coming soon.</div>}
